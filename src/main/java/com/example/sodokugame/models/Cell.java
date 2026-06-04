@@ -29,7 +29,7 @@ public class Cell {
     public int getValue() { return value; }
     public void setValue(int value) { this.value = value; }
 
-    public boolean isFixed() { return isLocked; }
-    public void setFixed(boolean fixed) { isLocked = fixed; }
+    public boolean isLocked() { return isLocked; }
+    public void setLocked(boolean locked) { isLocked = locked; }
 
 }

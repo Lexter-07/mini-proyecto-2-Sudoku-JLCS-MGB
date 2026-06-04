@@ -68,14 +68,4 @@ public class Board implements IBoard {
         return board;
     }
 
-
-    // Method to see results in console
-    public void printBoard() {
-        for (int i = 0; i < 36; i++) {
-            System.out.print(board.get(i).getValue() + " ");
-            if ((i + 1) % 6 == 0) System.out.println();
-        }
-    }
-
-
 }
